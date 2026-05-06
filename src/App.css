@@ -1,0 +1,121 @@
+.navbar {
+  background: white;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 14px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar h1 {
+  font-size: 22px;
+  color: #5b4ff5;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.feed-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.post-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 1px solid #e8e8f0;
+}
+
+.post-card h2 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.post-meta {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.post-content {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 14px;
+}
+
+.tag {
+  background: #ede9ff;
+  color: #5b4ff5;
+  border-radius: 20px;
+  padding: 3px 10px;
+  font-size: 12px;
+  margin-right: 6px;
+}
+
+.tags {
+  margin-bottom: 14px;
+}
+
+.form-container {
+  max-width: 580px;
+  margin: 60px auto;
+  background: white;
+  padding: 36px;
+  border-radius: 14px;
+  border: 1px solid #e8e8f0;
+}
+
+.form-container h2 {
+  margin-bottom: 24px;
+  font-size: 22px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-footer {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #666;
+}
+
+.comment-box {
+  margin-top: 16px;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 16px;
+}
+
+.comment-item {
+  background: #f7f7fb;
+  border-radius: 8px;
+  padding: 8px 14px;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.comment-input-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.comment-input-row input {
+  flex: 1;
+}
+
+.empty-state {
+  text-align: center;
+  color: #aaa;
+  margin-top: 60px;
+  font-size: 16px;
+}
